@@ -1,5 +1,5 @@
 
-  ---
+---
 title: "Mapping Nigerian Ancestry in New York City and Across the United States"
 author: "Fateen Baruwa"
 format:
@@ -10,9 +10,9 @@ format:
 execute:
   warning: false
   message: false
-  ---
+---
   
-  ## Task 1 -  Population by CBSA
+ Task 1 -  Population by CBSA
   
 ```{r}
 dir.create("data/mp03", recursive = TRUE, showWarnings = FALSE)
@@ -562,13 +562,13 @@ nyc_population_total <- sum(nyc_tracts$total_populationE, na.rm = TRUE)
 An estimated **`r scales::comma(commercial_residents)` NYC residents** lived in **`r nrow(commercial_tracts)` tracts** where commercial space made up more than half of recorded building floor area. That represents **`r scales::percent(commercial_residents / nyc_population_total, accuracy = 0.01)`** of the city's estimated population.
 
 
-#Finding Nigerian Community in New York and Across the United States
+### Finding Nigerian Community in New York and Across the United States
 
 I was born in Nigeria and moved to the United States when I was six. Growing up here, I always wondered how far Nigerian communities stretched, especially in a place like New York. In my experience, opportunity can give us a reason to move, and community can give us a reason to stay. I wanted to see what that looked like on a map.
 
 That pull of opportunity has a history. The Migration Policy Institute notes that Nigerian emigration increased as the country faced economic stagnation and political tensions in the late 1970s and 1980s. Education and professional opportunities were among the routes that brought Nigerians to the United States. That history gives some context for how communities took root across different parts of the country. Migration Policy Institute
 
-#Where New York’s Nigerian communities stand out
+### Where New York’s Nigerian communities stand out
 
 Using the 2020–2024 American Community Survey estimates, I counted approximately 37,123 New York City residents reporting Nigerian ancestry across the five boroughs. East New York–City Line in Brooklyn had the largest estimated count among the neighborhoods in my analysis, at 3,371 residents. Rockaway Beach–Arverne–Edgemere in Queens followed with 1,195, and Wakefield–Woodlawn in the Bronx had 1,161. What stood out to me was seeing three different boroughs represented at the top. If I were showing someone where to look for Nigerian communities in New York, I’d start with those three neighborhoods.
 
@@ -611,7 +611,7 @@ ggplot2::ggplot(nta_population) +
     plot.title = ggplot2::element_text(face = "bold")
   )
 ```
-#Beyond New York
+### Beyond New York
 
 Among the metro areas I compared, Houston–Pasadena–The Woodlands had an estimated 68,923 residents reporting Nigerian ancestry. Dallas–Fort Worth–Arlington had 50,098, and the Washington–Arlington–Alexandria metro area had 47,529. These figures cover each metro area, including surrounding communities.
 

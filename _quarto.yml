@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "STA 9750 Submission Material"
+  description:
+    Course Projects for STA 9750 at Baruch College
+  site-url: "https://fbaruwa.github.io/STA9750-2026-FALL/"
+  navbar:
+    background: primary
+    search: false
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Mini-Projects
+        menu:
+          - href: mp01.qmd
+            text: "Project 1: Netflix Viewing Trends"
+          - href: mp02.qmd
+            text: "Project 2: Green Transit Awards"
+          - href: mp03.qmd
+            text: "Project 3: Mapping Nigerian Ancestry"
+    
+format:
+  html:
+    theme: sketchy
+    toc: false
+
+editor:
+  mode: source
